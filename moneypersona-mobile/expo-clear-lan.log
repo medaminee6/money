@@ -1,0 +1,14 @@
+Starting project at C:\Users\LENOVO\OneDrive\Documents\stage\moneypersona-mobile
+Starting Metro Bundler
+
+warning: Bundler cache is empty, rebuilding (this may take a minute)
+Waiting on http://localhost:8081
+
+Logs for your project will appear below.
+ ERROR  Project is incompatible with this version of Expo Go
+
+The project you requested requires a newer version of Expo Go.
+
+How to fix this error:
+
+Download the latest version of Expo Go from the App Store.

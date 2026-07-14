@@ -1,0 +1,14 @@
+Starting project at C:\Users\LENOVO\OneDrive\Documents\stage\moneypersona-mobile
+Starting Metro Bundler
+warning: Bundler cache is empty, rebuilding (this may take a minute)
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+iOS .\index.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS .\index.js ▓▓░░░░░░░░░░░░░░ 13.7% ( 44/186)
+iOS .\index.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 69.3% (442/531)
+iOS .\index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.7% (762/763)
+iOS Bundled 11954ms index.js (773 modules)
+iOS .\index.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS .\index.js ▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 76.6% (505/577)
+iOS Bundled 6731ms index.js (759 modules)
+ WARN  SafeAreaView has been deprecated and will be removed in a future release. Please use 'react-native-safe-area-context' instead. See https://github.com/th3rdwave/react-native-safe-area-context

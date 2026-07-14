@@ -1,0 +1,23 @@
+Starting project at C:\Users\LENOVO\OneDrive\Documents\stage\moneypersona-mobile
+Starting Metro Bundler
+warning: Bundler cache is empty, rebuilding (this may take a minute)
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+iOS .\index.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS .\index.js ▓▓░░░░░░░░░░░░░░ 14.5% ( 40/181)
+iOS .\index.js ▓▓▓▓▓▓▓▓░░░░░░░░ 50.8% (337/473)
+iOS .\index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.7% (699/720)
+iOS Bundled 12758ms index.js (773 modules)
+iOS .\index.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS .\index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 82.2% (562/620)
+iOS Bundled 5842ms index.js (759 modules)
+ WARN  SafeAreaView has been deprecated and will be removed in a future release. Please use 'react-native-safe-area-context' instead. See https://github.com/th3rdwave/react-native-safe-area-context
+ LOG  Client ID request failed: [TypeError: Network request failed]
+ LOG  Client ID request failed: [TypeError: Network request failed]
+ LOG  Client ID request failed: [TypeError: Network request failed]
+ LOG  Client ID request failed: [TypeError: Network request failed]
+ LOG  Client ID request failed: [TypeError: Network request failed]
+ LOG  Client ID request failed: [TypeError: Network request failed]
+ LOG  Client ID request failed: [TypeError: Network request failed]
+ LOG  Client ID request failed: [TypeError: Network request failed]
+ LOG  Client ID request failed: [TypeError: Network request failed]
