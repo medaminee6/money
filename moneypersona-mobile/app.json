@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "MoneyPersona",
+    "slug": "moneypersona-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {},
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
